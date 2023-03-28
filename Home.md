@@ -1,1 +1,1 @@
-Welcome to the Intellij SFCC wiki!
+[Welcome to the Intellij SFCC wiki!](https://smokeelow.visualstudio.com/Intellij%20SFCC)
