@@ -1,1 +1,1 @@
-Welcome to the intellij-sfcc wiki!
+Welcome to the Intellij SFCC wiki!
